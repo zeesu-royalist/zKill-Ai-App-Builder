@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+.next/
+.env
+.env.local
+dist/
+build/
+
+# Clerk configuration (can include secrets)
+/.clerk/
